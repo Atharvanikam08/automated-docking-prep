@@ -10,5 +10,23 @@ A lightweight Python pre-processing and 3D structural visualization pipeline for
 - **2D & 3D Molecular Visualization:** Renders static 2D/3D plots via **RDKit** and **Matplotlib**, plus interactive 3D protein-ligand binding pocket and docking grid-box views via **py3Dmol** (in Google Colab).
 
 ## Quickstart
-```bash
+~~~bash
 pip install rdkit biopython requests matplotlib py3Dmol
+~~~
+Run `docking_prep.ipynb` directly via the **Open in Colab** badge inside the notebook for full interactive 3D rotation.
+
+## Sample Output (Eugenol vs. COX-2 `1CX2`)
+- **SMILES:** `COC1=C(C=CC(=C1)CC=C)O`
+- **MW:** 164.20 Da | **LogP:** 2.13 | **HBD:** 1 | **HBA:** 2 | **Lipinski Status:** PASS (0 violations)
+- **Vina Grid Center:** `X: 42.465, Y: 33.575, Z: 43.164`
+
+## Structural Visualizations
+
+### 2D Chemical Structure (Eugenol)
+![Eugenol 2D Structure](eugenol_2d.png)
+
+### 3D MMFF94 Energy-Minimized Conformer (Eugenol)
+![Eugenol 3D Conformer](eugenol_3d.png)
+
+### 3D Binding Pocket & AutoDock Vina Grid Box (COX-2 `1CX2`)
+![COX-2 3D Binding Pocket](cox2_binding_pocket_3d.png)
